@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en" xmlns="http://www.w3.org/1999/html">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <!--    new theme file styleB1 start  -->
+    <link rel="stylesheet" href="../../assets/css/style.css">
+    <!--    new theme file styleB1 end -->
+    <!--    page separate css start -->
+    <link rel="stylesheet" href="../../assets/css/pages/company/career.css">
+    <link rel="stylesheet" href="../../assets/css/faq.css">
+    <!--    page separate css end -->
+    <title>Career</title>
+</head>
+<body>
+<section class="custom-container">
+
+    <section class="section-padding">
+        <div class="row">
+            <div class="col-md-7">
+                <h1 class="heading_1">Join Brickclay to transform the digital landscape</h1>
+                <p class="paragraph">Work at the intersection of data, design, AI, and technology to craft <span
+                        class="d-md-block">solutions that drive real-world transformation.</span></p>
+            </div>
+        </div>
+        <div class="row img-header">
+            <div class="col-md-4 head-img-1">
+                <img src="../../assets/images/pages/career/head-img-1.png" class="image_responsive" alt="">
+            </div>
+            <div class="col-md-4 head-img-2">
+                <img src="../../assets/images/pages/career/head-img-2.png" class="image_responsive" alt="">
+            </div>
+            <div class="col-md-4 head-img-3">
+                <img src="../../assets/images/pages/career/head-img-3.png" class="image_responsive" alt="">
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <div class="row">
+            <div class="col-md-4">
+                <div class="badge">
+                    <img src="../../assets/images/icons/badge-star.svg" alt="" class="badge-icon">
+                    <p class="paragraph">Recognition and awards</p>
+                </div>
+                <h2 class="heading_3">Tech Champion, PNY</h2>
+                <p class="paragraph mb-0">Awarded Tech Champion by PNY in recognition of outstanding contributions to
+                    technology and innovation.</p>
+            </div>
+
+            <div class="col-md-5 offset_8_end">
+                <div class="embed_jobs_head embed_jobs_with_style_1">
+                    <div class="embed_jobs_head2">
+                        <div class="embed_jobs_head3">
+                            <div id="rec_job_listing_div"></div>
+                            <script type="text/javascript"
+                                    src="https://static.zohocdn.com/recruit/embed_careers_site/javascript/v1.0/embed_jobs.5a71e72320d517a462350c6022ccfe36.js"></script>
+                            <script type="text/javascript">
+                                // Function to add target="_blank" to <a> tags
+                                function addTargetBlank() {
+                                    var jobListingDiv = document.getElementById('rec_job_listing_div');
+                                    if (jobListingDiv) {
+                                        var jobLinks = jobListingDiv.querySelectorAll('a');
+                                        jobLinks.forEach(function (link) {
+                                            link.setAttribute('target', '_blank');
+                                        });
+                                    }
+                                }
+
+                                // Use MutationObserver to detect changes in the DOM
+                                var observer = new MutationObserver(function (mutations) {
+                                    mutations.forEach(function (mutation) {
+                                        if (mutation.addedNodes.length > 0) {
+                                            addTargetBlank();
+                                        }
+                                    });
+                                });
+
+                                // Start observing changes in the rec_job_listing_div
+                                var targetNode = document.getElementById('rec_job_listing_div');
+                                if (targetNode) {
+                                    observer.observe(targetNode, {childList: true, subtree: true});
+                                }
+
+                                // Load Zoho Recruit script
+                                rec_embed_js.load({
+                                    widget_id: "rec_job_listing_div",
+                                    page_name: "Careers",
+                                    source: "CareerSite",
+                                    site: "https://brickclay.zohorecruit.com",
+                                    empty_job_msg: "No current Openings"
+                                });
+                            </script>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-padding">
+        <div class="row">
+            <div class="col-md-6">
+                <div class="badge">
+                    <img src="../../assets/images/icons/badge-star.svg" alt="" class="badge-icon">
+                    <p class="paragraph">Simple, transparent, and human</p>
+                </div>
+                <h2 class="heading_3">From hello to hired</h2>
+                <p class="paragraph mb-0">We believe great partnerships start with great conversations. Our hiring process is designed to be clear, fair, and focused on discovering mutual fit — because finding the right people matters as much as finding the right skills.</p>
+
+                <div>
+                    <div class="hiring-accordion">
+                        <!-- FAQ Item 1 - Expanded by default -->
+                        <div class="hiring-item active">
+                            <button class="hiring-question" type="button">
+                                <span class="hiring-text">Apply online</span>
+                                <span class="hiring-icon">
+                        <img src="../../assets/images/icons/Minus.svg" class="hiring-minus" alt="">
+                        <img src="../../assets/images/icons/Plus.svg" class="hiring-plus" alt="">
+                    </span>
+                            </button>
+                            <div class="hiring-answer">
+                                <p>Submit your application and tell us what excites you about working at Brickclay.</p>
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-5 offset_8_end">
+                <img src="../../assets/images/pages/career/head-img-2.png" class="image_responsive" alt="">
+            </div>
+        </div>
+    </div>
+
+    <section class="section-padding">
+        <div class="custom-container">
+            <h1 class="heading_3">Perks and benefits</h1>
+
+            <div class="grid-container">
+                <div class="grid-item">
+                    <img src="../../assets/images/pages/career/perks-and-benefits/Work-from-anywhere.svg" class="icon"
+                         alt="">
+                    <div>
+                        <h3 class="heading_5">Work from anywhere</h3>
+                        <p class="paragraph">Collaborate with global teams and make an impact from wherever you are.</p>
+                    </div>
+                </div>
+
+                <div class="grid-item">
+                    <img src="../../assets/images/pages/career/perks-and-benefits/Flexible-schedules.svg" class="icon"
+                         alt="">
+                    <div>
+                        <h3 class="heading_5">Flexible schedules</h3>
+                        <p class="paragraph">Balance work and life with hours that fit your productivity and
+                            lifestyle.</p>
+                    </div>
+
+                </div>
+                <div class="grid-item">
+                    <img src="../../assets/images/pages/career/perks-and-benefits/Exciting-projects.svg" class="icon"
+                         alt="">
+                    <div>
+                        <h3 class="heading_5">Exciting projects</h3>
+                        <p class="paragraph">Work on diverse challenges that span industries, technologies, and
+                            ideas.</p>
+                    </div>
+
+                </div>
+                <div class="grid-item">
+                    <img src="../../assets/images/pages/career/perks-and-benefits/Continuous-learning.svg" class="icon"
+                         alt="">
+                    <div>
+                        <h3 class="heading_5">Continuous learning</h3>
+                        <p class="paragraph">Access trainings, mentorship, and certifications to keep your skills sharp
+                            and future-ready.</p>
+                    </div>
+
+                </div>
+
+                <div class="grid-item">
+                    <img src="../../assets/images/pages/career/perks-and-benefits/Health-and-wellbeing.svg" class="icon"
+                         alt="">
+                    <div>
+                        <h3 class="heading_5">Health and wellbeing</h3>
+                        <p class="paragraph">Enjoy comprehensive medical coverage and wellness initiatives designed to
+                            support you and your family.</p>
+                    </div>
+
+                </div>
+                <div class="grid-item">
+                    <img src="../../assets/images/pages/career/perks-and-benefits/Career-growth.svg" class="icon"
+                         alt="">
+                    <div>
+                        <h3 class="heading_5">Career growth</h3>
+                        <p class="paragraph">Advance through clear pathways for growth, leadership, and new
+                            challenges.</p>
+                    </div>
+
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <h3 class="heading_3">General queries</h3>
+        <div class="faq-accordion">
+            <!-- FAQ Item 1 - Expanded by default -->
+            <div class="faq-item active">
+                <button class="faq-question" type="button">
+                    <span class="question-text">What types of roles are available at Brickclay?</span>
+                    <span class="faq-icon">
+                        <img src="../../assets/images/icons/Minus.svg" class="icon-minus" alt="">
+                        <img src="../../assets/images/icons/Plus.svg" class="icon-plus" alt="">
+                    </span>
+                </button>
+                <div class="faq-answer">
+                    <p>We hire across multiple disciplines including data science, product engineering, design, cloud
+                        infrastructure, and business strategy to deliver full stack digital transformation
+                        solutions.</p>
+                </div>
+            </div>
+
+            <!-- FAQ Item 2 -->
+            <div class="faq-item">
+                <button class="faq-question" type="button">
+                    <span class="question-text">Can I work remotely or on flexible hours?</span>
+                    <span class="faq-icon">
+                        <img src="../../assets/images/icons/Minus.svg" class="icon-minus" alt="">
+                        <img src="../../assets/images/icons/Plus.svg" class="icon-plus" alt="">
+                    </span>
+                </button>
+                <div class="faq-answer">
+                    <p>Yes, we offer flexible work arrangements including remote work options and flexible hours to help
+                        you balance work and life according to your productivity and lifestyle preferences.</p>
+                </div>
+            </div>
+
+            <!-- FAQ Item 3 -->
+            <div class="faq-item">
+                <button class="faq-question" type="button">
+                    <span class="question-text">Does Brickclay support learning and professional growth?</span>
+                    <span class="faq-icon">
+                        <img src="../../assets/images/icons/Minus.svg" class="icon-minus" alt="">
+                        <img src="../../assets/images/icons/Plus.svg" class="icon-plus" alt="">
+                    </span>
+                </button>
+                <div class="faq-answer">
+                    <p>Absolutely. We invest in your growth through curated learning programs, certifications, and
+                        skill-building opportunities. You'll have access to trainings, mentorship, and certifications to
+                        keep your skills sharp and future-ready.</p>
+                </div>
+            </div>
+
+            <!-- FAQ Item 4 -->
+            <div class="faq-item">
+                <button class="faq-question" type="button">
+                    <span class="question-text">What is the company culture like?</span>
+                    <span class="faq-icon">
+                        <img src="../../assets/images/icons/Minus.svg" class="icon-minus" alt="">
+                        <img src="../../assets/images/icons/Plus.svg" class="icon-plus" alt="">
+                    </span>
+                </button>
+                <div class="faq-answer">
+                    <p>At Brickclay, trust, creativity, and continuous learning fuel every success. We believe great
+                        work begins with great people, and we foster a supportive environment that gives you the room,
+                        trust, and resources to do your best work. At Brickclay, trust, creativity, and continuous
+                        learning fuel every success. We believe great work begins with great people, and we foster a
+                        supportive environment that gives you the room, trust, and resources to do your best work.</p>
+                </div>
+            </div>
+
+            <!-- FAQ Item 5 -->
+            <div class="faq-item">
+                <button class="faq-question" type="button">
+                    <span class="question-text">How does Brickclay recognize and reward its employees?</span>
+                    <span class="faq-icon">
+                        <img src="../../assets/images/icons/Minus.svg" class="icon-minus" alt="">
+                        <img src="../../assets/images/icons/Plus.svg" class="icon-plus" alt="">
+                    </span>
+                </button>
+                <div class="faq-answer">
+                    <p>We recognize and reward our employees through clear pathways for growth, leadership
+                        opportunities, and new challenges. We offer comprehensive medical coverage, wellness
+                        initiatives, and advancement opportunities designed to support you and your family.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</section>
+</body>
+<!--Jquery BrickClay Theme-->
+<script src="https://www.brickclay.com/wp-includes/js/jquery/jquery.min.js"></script>
+<script src="../../assets/js/faq.js"></script>
+
+<script>
+    (function($) {
+        'use strict';
+
+        $(document).ready(function() {
+            // Handle FAQ accordion toggle
+            $('.hiring-question').on('click', function() {
+                var $faqItem = $(this).closest('.hiring-item');
+                var $faqAnswer = $faqItem.find('.hiring-answer');
+                var isActive = $faqItem.hasClass('active');
+
+                // Close all other FAQ items
+                $('.hiring-item').removeClass('active');
+                $('.hiring-answer').css('max-height', '0');
+
+                // Toggle current item
+                if (!isActive) {
+                    $faqItem.addClass('active');
+                    var answerHeight = $faqAnswer[0].scrollHeight;
+                    $faqAnswer.css('max-height', answerHeight + 'px');
+                }
+            });
+
+            // Set initial state for active item
+            var $activeItem = $('.hiring-item.active');
+            if ($activeItem.length) {
+                var $activeAnswer = $activeItem.find('.hiring-answer');
+                var activeHeight = $activeAnswer[0].scrollHeight;
+                $activeAnswer.css('max-height', activeHeight + 'px');
+            }
+        });
+
+    })(jQuery);
+
+
+</script>
+
+</html>

@@ -1,0 +1,319 @@
+/* our story section start  */
+
+.our-story .heading_1{
+    margin-bottom: 16px;
+}
+.story-heading{
+     font-weight: 400;
+    font-size: 28px;
+    line-height: 40px;
+    letter-spacing: -0.85px;
+    margin-bottom: 30px;
+    color: #000000;
+}
+.our-story-images{
+    margin-top: 45px;
+    height: 100%;
+}
+/* our story section end  */
+
+/* black section start  */
+.black-padding{
+    padding: 120px 0;
+}
+.vision-heading{
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 21px;
+    margin-bottom: 8px;
+    color:#B6B6B6 ;
+}
+.vision-para{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 25px;
+    color:#FFFFFF ;
+}
+.mission-para{
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 40px;
+    color:#FFFFFF;
+}
+/* black section start  */
+
+
+/* principles section start  */
+.principles-section .heading_3{
+    margin-bottom: 60px;
+}
+.principles-wrapper{
+    border-top: 1px solid rgba(228, 228, 228, 1);
+}
+.principles-heading{
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 26px;
+    color: #000000;
+    margin-top: 17px;
+    margin-bottom: 8px;
+}
+/* principles section end  */
+
+/* drive us section start  */
+.driveUs-section{
+    margin-bottom: 40px;  
+}
+.driveUs-section .heading_3{
+    margin-bottom: 60px;  
+}
+.driveUs-section .principles-heading{
+    margin-bottom: 20px;  
+    margin-top: 0;
+}
+/* drive us section end  */
+  /* about cards start   */
+.about-card{
+    padding: 54px 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 5px;
+    min-height: 353px;
+}
+.about-card.border-r{
+    border-right: 1px solid rgba(228, 228, 228, 1);
+}
+.about-card .heading_3{
+   margin-bottom: 5px;
+}
+.about-card .paragraph{
+   margin-bottom: 0;
+}
+.about-card .sm-heading{
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 25px;
+    color: #6D6D6D;
+}
+  /* about cards end  */
+
+  /* champion cards start   */
+  
+.champion-section .heading_3{
+    margin-bottom: 16px;
+}
+/* .champion-section .paragraph{
+    margin-bottom: 30px;
+} */
+  /* champion cards end   */
+
+
+.mb-0{
+    margin-bottom: 0;
+}
+
+
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    max-width: 1568px;
+    margin: 0 auto;
+}
+@media (min-width: 768px) and (max-width: 1600px) {
+.grid-container {
+    padding: 0 48px;
+}
+}
+
+.grid-item {
+    padding: 40px 50px;
+}
+.grid-item .heading_4{ 
+   color: #FFFFFF; 
+   margin-bottom: 255px;
+}
+
+.grid-item .paragraph {
+    margin-bottom: 0;
+    color: #B6B6B6;
+}
+
+.grid-item:nth-child(1) {
+    border-right: 1px solid #323232;
+    border-bottom: 1px solid #323232;
+}
+.grid-item:nth-child(2) {
+    border-right: 1px solid #323232;
+    border-bottom: 1px solid #323232;
+}
+.grid-item:nth-child(3) {
+
+    border-bottom: 1px solid #323232;
+}
+.grid-item:nth-child(4) {
+    border-right: 1px solid #323232;
+}
+.grid-item:nth-child(5) {
+    border-right: 1px solid #323232;
+}
+
+
+/* Tablet Styles */
+@media (max-width: 1024px) {
+
+    .grid-container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(3, 1fr);
+    }
+
+
+    
+.grid-item .heading_4{ 
+   color: #FFFFFF; 
+   margin-bottom: 155px;
+}
+
+
+
+    .grid-item:nth-child(1) {
+        border-right: 1px solid #323232;
+        border-bottom: 1px solid #323232;
+    }
+    .grid-item:nth-child(2) {
+        border-right: 0;
+        border-bottom: 1px solid #323232;
+    }
+    .grid-item:nth-child(3) {
+        border-right: 1px solid #323232;
+
+        border-bottom: 1px solid #323232;
+    }
+    .grid-item:nth-child(4) {
+        border-right: 0;
+        border-bottom: 1px solid #323232;
+    }
+    .grid-item:nth-child(5) {
+        border-right: 1px solid #323232;
+    }
+
+
+    /*.grid-container {*/
+    /*    grid-template-columns: repeat(2, 1fr);*/
+    /*    grid-template-rows: repeat(3, 1fr);*/
+    /*}*/
+
+    /*.grid-item {*/
+    /*    padding: 40px 32px;*/
+    /*}*/
+
+    /*.grid-item:nth-child(3n) {*/
+    /*    border-right: 1px solid #ffffff;*/
+    /*}*/
+
+    /*.grid-item:nth-child(2n) {*/
+    /*    border-right: none;*/
+    /*}*/
+
+    /*.grid-item:nth-child(n + 5) {*/
+    /*    border-bottom: none;*/
+    /*}*/
+
+    /*.grid-item p {*/
+    /*    font-size: 16px;*/
+    /*}*/
+}
+
+
+
+
+
+@media (max-width: 1023px) {
+   .our-story-images{
+    margin-top: 20px;
+}
+.about-card.border-r{
+    border-right: none;
+}
+}
+
+
+
+@media (max-width: 768px) {
+/* our story section start  */
+   .our-story-images{
+    margin-top: 0px;
+}
+
+.story-heading{
+    font-size: 24px;
+    line-height: 28px;
+    margin-bottom: 10px;
+    color: var(--black);
+}
+.our-story{
+    margin-bottom: 20px;
+}
+/* our story section end  */
+
+/* principles section start  */
+.principles-section .heading_3{
+    margin-bottom: 30px;
+}
+.principles-wrapper{
+    margin-bottom: 15px;
+}
+.principles-heading{
+    font-size: 16px;
+    line-height: 22px;
+    margin-bottom: 10px;
+}
+/* principles section end  */
+/* drive us section start  */
+
+.driveUs-section{
+    margin-bottom: 20px;  
+}
+.driveUs-section .heading_3{
+    margin-bottom: 15px;  
+}
+.driveUs-section .principles-heading{
+    margin-bottom: 20px;  
+    margin-top: 0;
+}
+/* drive us section end  */
+
+ /* about cards start   */
+.about-card{
+    padding: 0;
+    min-height: 133px;
+}
+.about-card .paragraph{
+   margin-bottom: 20px;
+}
+.about-card .sm-heading{
+    font-size: 14px;
+    line-height: 20px;
+}
+.direction-reverse{
+    flex-direction: column-reverse;
+}
+ /* about cards end */
+
+  /* champion cards start   */
+  
+.champion-section .heading_3{
+    margin-bottom: 10px;
+}
+.champion-section .paragraph{
+    margin-bottom: 0px;
+}
+  /* champion cards end   */
+.badge{
+    margin-bottom: 20px;
+}
+}

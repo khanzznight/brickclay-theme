@@ -1,0 +1,272 @@
+.img-header {
+    margin-top: -80px;
+}
+.head-img-1 {
+    margin-top: 172px;
+}
+.head-img-2 {
+    margin-top: 86px;
+}
+.head-img-3 {
+
+}
+
+
+
+/*job section start */
+
+.job_main_section {
+    padding-top: 100px;
+}
+.zrsite_City, .zrsite_Country, .zrsite_Job_Type, .rec-grp-heading {display: none !important;}
+.rec_job_listing_div_jobs {
+    border-radius: 8px;
+    background: #FFF;
+    padding: 22px 38px;
+}
+.rec-group li{
+    list-style-type: none;
+}
+.rec-job-title a {
+    color: #000;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    letter-spacing: -0.16px;
+    display: block;
+    position: relative;
+    padding: 18px 0;
+}
+.rec-job-title {
+    border-bottom: 1px solid #DFE4EA;
+}
+.rec-job-info:last-child .rec-job-title {
+    border-bottom: none;
+}
+.rec-job-title a::before {
+    content: '';
+    background-image: url("https://www.brickclay.com/wp-content/themes/brickclay/images/diagnal_arrow_icon.svg");
+    height: 15px;
+    width: 15px;
+    position: absolute;
+    top: 58%;
+    transform: translate(0%, -50%);
+    right: 0;
+    background-repeat: no-repeat;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+}
+.rec-job-title a:hover::before, .rec-job-title a:hover::after{
+    opacity: 1;
+}
+
+.rec-job-title a::after {
+    content: 'Apply Now';
+    position: absolute;
+    font-size: 16px;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+    top: 54%;
+    transform: translate(-20%, -50%);
+    right: 1%;
+}
+
+/*job section end*/
+
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    margin-top: 60px;
+}
+
+.grid-item {
+    padding: 54px 32px 24px 32px;
+    /*display: flex;*/
+    /*align-items: center;*/
+    /*justify-content: center;*/
+    /*text-align: center;*/
+}
+.grid-item .icon {
+    margin-bottom: 63px;
+}
+.grid-item .heading_5 {
+    margin-bottom: 7px;
+}
+.grid-item .paragraph {
+    margin-bottom: 8px;
+}
+
+.grid-item:nth-child(1) {
+    border-right: 1px solid #E4E4E4;
+    border-bottom: 1px solid #E4E4E4;
+}
+.grid-item:nth-child(2) {
+    border-right: 1px solid #E4E4E4;
+    border-bottom: 1px solid #E4E4E4;
+}
+.grid-item:nth-child(3) {
+
+    border-bottom: 1px solid #E4E4E4;
+}
+.grid-item:nth-child(4) {
+    border-right: 1px solid #E4E4E4;
+}
+.grid-item:nth-child(5) {
+    border-right: 1px solid #E4E4E4;
+}
+
+
+/* Tablet Styles */
+@media (max-width: 1024px) {
+
+    .grid-container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(3, 1fr);
+    }
+
+
+
+    .grid-item:nth-child(1) {
+        border-right: 1px solid #E4E4E4;
+        border-bottom: 1px solid #E4E4E4;
+    }
+    .grid-item:nth-child(2) {
+        border-right: 0;
+        border-bottom: 1px solid #E4E4E4;
+    }
+    .grid-item:nth-child(3) {
+        border-right: 1px solid #E4E4E4;
+
+        border-bottom: 1px solid #E4E4E4;
+    }
+    .grid-item:nth-child(4) {
+        border-right: 0;
+        border-bottom: 1px solid #E4E4E4;
+    }
+    .grid-item:nth-child(5) {
+        border-right: 1px solid #E4E4E4;
+    }
+
+
+    /*.grid-container {*/
+    /*    grid-template-columns: repeat(2, 1fr);*/
+    /*    grid-template-rows: repeat(3, 1fr);*/
+    /*}*/
+
+    /*.grid-item {*/
+    /*    padding: 40px 32px;*/
+    /*}*/
+
+    /*.grid-item:nth-child(3n) {*/
+    /*    border-right: 1px solid #ffffff;*/
+    /*}*/
+
+    /*.grid-item:nth-child(2n) {*/
+    /*    border-right: none;*/
+    /*}*/
+
+    /*.grid-item:nth-child(n + 5) {*/
+    /*    border-bottom: none;*/
+    /*}*/
+
+    /*.grid-item p {*/
+    /*    font-size: 16px;*/
+    /*}*/
+}
+
+
+
+
+
+
+
+/* FAQ Section */
+.hiring-accordion {
+    margin-top: 24px;
+}
+
+.hiring-item {
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.hiring-question {
+    width: 100%;
+    padding: 25px 0 20px 0;
+    background: none;
+    border: none;
+    text-align: left;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.hiring-text {
+    font-size: 20px;
+    line-height: 26px;
+    font-weight: 400;
+    color: #000000;
+    flex: 1;
+}
+
+.hiring-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: #f5f5f5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+
+.hiring-icon .hiring-minus,
+.hiring-icon .hiring-plus {
+    position: absolute;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.hiring-icon .hiring-minus {
+    opacity: 0;
+    transform: rotate(90deg);
+}
+
+.hiring-icon .hiring-plus {
+    opacity: 1;
+    transform: rotate(0deg);
+}
+
+.hiring-item.active .hiring-icon .hiring-minus {
+    opacity: 1;
+    transform: rotate(0deg);
+}
+
+.hiring-item.active .hiring-icon .hiring-plus {
+    opacity: 0;
+    transform: rotate(-90deg);
+}
+
+/* FAQ Answer */
+.hiring-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease, padding 0.4s ease;
+    padding: 0 0;
+}
+
+.hiring-answer p {
+    font-size: 16px;
+    font-weight: 400;
+    color: #666666;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+
+
